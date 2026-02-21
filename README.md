@@ -1,5 +1,5 @@
 # Generative Adversarial Network
-This is a project-based course delivered by P. Dhameliya on Coursera.  The project entails using PyTorch to build a Deep Convolutional Generative Adversarial Network (DCGAN) to generate handwritten digits.
+This is a project-based course that entails using PyTorch to build a Deep Convolutional Generative Adversarial Network (DCGAN) to generate handwritten digits.
 
 ### Objective
 - Using DataLoader to load the dataset into batches
